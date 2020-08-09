@@ -15,7 +15,7 @@
 	- auto fetching of system details
 	- Autocommit
 - `stock diff` through CLI
-- Integration with Wisdom/TFBoard
+- Integration with Visdom/TFBoard
 
 
 
