@@ -7,7 +7,7 @@
 
 ### Improvements
 
-- Extend the stock import to more pytorch datasets
+- Extend `stock import` to more pytorch datasets
 - Make experiment API to take activations
 - `.keys()` should return relevant names
 - Python API documentation
@@ -21,3 +21,55 @@
 ### Bug fixes
 
 - Column creation should happen in context manager since we implicitly create columns in `.model`
+
+
+***
+
+## Release 0.4
+
+### New features
+
+- Visdom/TFBoard integration
+- `stock diff` command
+- MLflow integration
+- Catalyst integration
+
+### Improvements
+
+- Test suite for all OS
+- Exporter
+- Extend `stock import` to all pytorch datasets
+- Share-able write enabled Stock object
+- Use bulk importer from hangar for `stock import`
+- Make variable sized image store in `stock import`
+- Document versioning
+
+### Stockroom Universe
+
+- Effective partial cloning for required data in each node for distributed training
+
+
+***
+
+## TBD
+
+### New Features
+
+- Git Hooks for git integration
+- Branching and merging (stock history in head.stock file)
+- integrate cml.dev
+- Run() as a concept
+	- Mark experiments under run id
+	- auto fetching of system details
+	- Autocommit
+
+### Stockroom Universe
+
+- Activation / output analysis
+- Model deployment
+- Classify most wrongly predicted classes
+- Lime and Shape and fromage for Model diff
+- Hyper parameter sweep
+- Distribution shift difference between data diff
+- Tensor decompostion and tensorly
+- On GPU data augmentation on dataset level
