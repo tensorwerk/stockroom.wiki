@@ -4,10 +4,14 @@
 
 - Auto-magic column creation
 - Storing blob data through model/experiment
+- Exporter
+- Visdom/TFBoard integration
 
 ### Improvements
 
 - Extend `stock import` to more pytorch datasets
+- Share-able write-enabled Stock object
+- Use bulk importer from hangar for `stock import`
 - Make experiment API to take activations
 - `.keys()` should return relevant names
 - Python API documentation
@@ -29,7 +33,6 @@
 
 ### New features
 
-- Visdom/TFBoard integration
 - `stock diff` command
 - MLflow integration
 - Catalyst integration
@@ -37,11 +40,8 @@
 ### Improvements
 
 - Test suite for all OS
-- Exporter
 - Extend `stock import` to all pytorch datasets
-- Share-able write enabled Stock object
-- Use bulk importer from hangar for `stock import`
-- Make variable sized image store in `stock import`
+- Make variable-sized image store in `stock import`
 - Document versioning
 
 ### Stockroom Universe
