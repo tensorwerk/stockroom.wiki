@@ -3,11 +3,12 @@
 ### New features
 
 - Visdom/TFBoard integration
-- Exporter
-- Storing blob data through model/experiment
-- `stock diff` command
+- PyTorch Lightning DataModule integration
 - MLflow integration
 - Catalyst integration
+- Exporter that exports tensor data to real-world data sample
+- Storing blob data through model/experiment
+- `stock diff` command
 - `stock import` to work with custom importers
 - More pytorch datasets to be supported through `stock import`
 
@@ -35,6 +36,7 @@
 
 ### New Features
 
+- StockRoom UI
 - Git Hooks for git integration
 - Auto-magic column creation
 - Branching and merging (stock history in head.stock file)
